@@ -55,6 +55,7 @@ nav h3 {
     max-width: 1140px;
     margin: 116px auto 0;
     display: flex;
+    align-items: center;
     justify-content: space-between;
 }
 .action-content h2 {
@@ -172,4 +173,43 @@ nav h3 {
     width: 840px;
     margin-top: 20px;
     border-radius: 48px;
+}
+#touch-section {
+    max-width: 1140px;
+    width: 100%;
+    margin: 92.23px auto 0;
+    padding: 71px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.touch-content h1 {
+    font-size: 97px;
+}
+.input-box label {
+    display: inline-block;
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+.input-box input {
+    width: 497px;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #D6DDED;
+    background-color: #FFFFFF;
+}
+.input-box textarea {
+    width: 497px;
+    height: 135px;
+    padding: 20px 32px;
+    border-radius: 10px;
+    border: 1px solid #D6DDED;
+    background-color: #FFFFFF;
+    resize: none;
+}
+.input-box .input-button {
+    width: 497px;
+    /* padding: 19px 201px; */
 }
