@@ -158,3 +158,18 @@ nav h3 {
     padding: 71px 150px;
     background-color: #FFFFFF;
 }
+#focus h3 {
+    font-size: 30px;
+    color: #000000c0;
+    margin-bottom: 20px;
+}
+#focus p {
+    font-size: 14px;
+    color: #000000c0;
+    margin-bottom: 20px;
+}
+#focus img {
+    width: 840px;
+    margin-top: 20px;
+    border-radius: 48px;
+}
