@@ -131,6 +131,11 @@ nav h3 {
     border: none;
     padding: 24px;
     background-color: #F2EDED;
+    transition: 0.3s;
+}
+.feedback:hover {
+    border: 1px solid #75757577;
+    box-shadow: 0 0 30px 0 rgba(0, 0, 0, 0.329);
 }
 .feedback .icon {
     margin-bottom: 24px;
