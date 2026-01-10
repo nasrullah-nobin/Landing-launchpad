@@ -16,6 +16,12 @@ body {
     padding: 12px 36px;
     border: none;
     border-radius: 10px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.btn:hover {
+    background-color: #c7c7d4be;
+    color: #d17474;
 }
 
 header {
@@ -199,6 +205,12 @@ nav h3 {
     border-radius: 10px;
     border: 1px solid #D6DDED;
     background-color: #FFFFFF;
+    outline: 0;
+}
+.input-box input:focus {
+    font-size: 20px;
+    outline: 2px solid #4E47FF;
+    box-shadow: 0  0 10px rgba(78, 71, 255, 0.4) ;
 }
 .input-box textarea {
     width: 497px;
@@ -208,6 +220,12 @@ nav h3 {
     border: 1px solid #D6DDED;
     background-color: #FFFFFF;
     resize: none;
+    outline: 0;
+}
+.input-box textarea:focus{
+    outline: 2px solid #4E47FF;
+    font-size: 24px;
+    box-shadow: 0 0 10px rgba(78, 71, 255, 0.4);
 }
 .input-box .input-button {
     width: 497px;
@@ -235,6 +253,16 @@ footer ul {
     justify-content: center;
     gap: 48px;
     list-style: none;
+}
+
+footer li a {
     color: #8987A1;
-    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+footer li a:hover{
+    color: #4E47FF;
+}
+footer li a:focus {
+    font-size: 20px;
 }
